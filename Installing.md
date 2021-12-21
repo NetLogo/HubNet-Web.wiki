@@ -14,7 +14,8 @@
 ### Galapagos
 
   * [Clone it](https://github.com/NetLogo/Galapagos/)
-  * Enter the repository and enter `sbt run`
+  * Enter the repository and checkout the `wip-hnw` branch
+  * Execute `sbt run`
   * Query http://localhost:9000 in your browser
     * The first time, it may take a couple of minutes to download, compile, and load
 
